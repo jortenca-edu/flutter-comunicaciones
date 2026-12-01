@@ -1,11 +1,13 @@
-$schema: https://api.gitbook.com/openapi.yaml#/components/schemas/GitSyncSiteConfig
+
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 
 site:
-  title: Comunicaciones en Flutter
+  title: Flutter - Comunicaciones
   structure:
     - type: space
       key: comunicaciones-flutter
-      title: Comunicaciones en Flutter
+      title: Flutter - Comunicaciones
       path: comunicaciones-flutter
+      default: true
       content:
         directory: ./
