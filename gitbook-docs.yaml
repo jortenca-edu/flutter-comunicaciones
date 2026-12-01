@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Flutter - Comunicaciones
+  title: Flutter - Geolocalización
   structure:
     - type: space
       key: comunicaciones-flutter
